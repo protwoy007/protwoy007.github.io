@@ -223,7 +223,7 @@ window.PORTFOLIO_DATA = {
       "photos": []
     },
     {
-      "title": "Vibe Mather",
+      "title": "Vibe Matcher",
       "visual": "generic",
       "emoji": "💬",
       "desc": "A campus social platform for DIU students to find friends by shared interests. Uses a weighted tag-matching algorithm, fuzzy autocorrection, 1-on-1 messaging and keyword-based moderation.",
